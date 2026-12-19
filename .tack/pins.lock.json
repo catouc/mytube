@@ -1,0 +1,10 @@
+{
+  "nixpkgs": {
+    "type": "github",
+    "owner": "nixos",
+    "repo": "nixpkgs",
+    "rev": "65f9a5f6d425dbe305d68d05b38ed47e2d852511",
+    "narHash": "sha256-9jjnD44CEUNjsmiDa2a8KeN1Z9ZrAhy3U7OP/SA0Aro=",
+    "lastModified": 1797663613
+  }
+}

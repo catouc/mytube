@@ -3,11 +3,13 @@
   lib,
   rustPlatform,
   sqlite,
+  ffmpeg,
+  deno,
 }:
 
 rustPlatform.buildRustPackage {
   pname = "mytube";
-  version = "v0.6.0";
+  version = "v0.8.1";
   src = lib.fileset.toSource {
     root = ./.;
     fileset = lib.fileset.difference ./. ./result;

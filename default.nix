@@ -1,5 +1,6 @@
 let
-  nixpkgs = fetchTarball "https://github.com/NixOS/nixpkgs/tarball/nixos-25.11";
+  sources = import ./.tack;
+  nixpkgs = sources.nixpkgs;
   pkgs = import nixpkgs { config = {}; overlays = []; };
 in
 {

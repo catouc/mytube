@@ -12,7 +12,7 @@ rustPlatform.buildRustPackage {
   version = "v0.8.1";
   src = lib.fileset.toSource {
     root = ./.;
-    fileset = lib.fileset.difference ./. ./result;
+    fileset = lib.fileset.gitTracked ./.;
   };
   propagatedBuildInputs = [
 		sqlite

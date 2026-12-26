@@ -15,7 +15,7 @@ in
 
     package = mkOption {
       type = types.package;
-      default = pkgs.mytube;
+      default = pkgs.callPackage ../mytube.nix { };
       description = "Overwrite the package to use";
     };
 
@@ -27,7 +27,7 @@ in
     };
 
     dataDir = mkOption {
-      type = types.path;
+      type = types.str;
       default = "/var/mytube";
       example = "/home/user";
       description = "The data dir, mostly holds the database file";
